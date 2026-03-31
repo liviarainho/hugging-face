@@ -1,6 +1,7 @@
 from __future__ import annotations
  
 import argparse
+import os
 from pathlib import Path
  
 import joblib as jl
@@ -11,6 +12,7 @@ from huggingface_hub import HfApi
  
 PROJECT_DIR = Path(__file__).resolve().parent
 FILES_TO_UPLOAD = ("model.pkl", "README.md", "requirements.txt")
+HF_TOKEN = os.environ.get("HF_TOKEN")
  
  
 def build_requirements() -> str:
