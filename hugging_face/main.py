@@ -1,6 +1,6 @@
 from huggingface_hub import HfApi, login
 
-login()
+login(token="")
 
 api = HfApi()
 
