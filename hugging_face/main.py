@@ -5,7 +5,7 @@ login()
 api = HfApi()
 
 repo_url = api.create_repo(
-    repo_id="Bedimand/fraud-detector-v1",
+    repo_id="liviarainhoo/fraude",
     repo_type="model",
     exist_ok=True,
     private=False
